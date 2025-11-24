@@ -1,0 +1,61 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    
+    <title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <link rel="stylesheet" href="images/CitrusIsland.css" type="text/css" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+   <div id="wrap">
+  <div id="header">
+    <form method="post" class="search" action="#">
+      
+    </form>
+    <h1 id="logo">GIFT<span>GALLERY</span></h1>
+    
+  </div>
+  <div id="menu">
+    <ul>
+      <li id="current"><a href="Home.aspx">Home</a></li>
+      <li><a href="Registration.aspx" style="background-color: #000080">Registration</a></li>
+      <li><a href="category.aspx" style="background-color: #000080">Category</a></li>
+      <li><a href="subcategory.aspx" style="background-color: #000080">Subcategory</a></li>
+      <li><a href="Product.aspx" style="background-color: #000080">Product</a></li>
+     <%-- <li><a href="Feedback.aspx" style="background-color: #000080">Feedback</a></li>
+      <li><a href="" style="background-color: #000080">About</a></li>--%>
+      <li><a href="Logout.aspx" style="background-color: #000080">Logout</a></li>
+    </ul>
+  </div>
+  <div id="sidebar" >
+  </div>
+  <div id="main"> <a name="TemplateInfo"></a>
+    
+    <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+  
+  </div>
+  <div id="rightbar">
+    <h1>&nbsp;</h1>
+  </div>
+</div>
+<div id="footer">
+  <div id="footer-content">
+      <div id="footer-right"> <a href="#">NIDHI</a> | <a href="#">PAYAL</a> | <a href="#">NIDHI</a>
+  </div>
+</div>
+   
+   
+   
+ 
+    
+</body>
+</html>

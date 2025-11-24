@@ -1,0 +1,59 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    
+    <title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <link rel="stylesheet" href="images/CitrusIsland.css" type="text/css" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+<form id="form1" runat="server">
+   <div id="wrap">
+  <div id="header">
+    <%--<form method="post" class="search" action="#">--%>
+    <%--</form>--%>
+    <h1 id="logo">GIFT<span>GALLERY</span></h1>
+    
+  </div>
+  <div id="menu">
+    <ul>
+      <li id="current"><a href="Home.aspx">Home</a></li>      
+      <li><a href="Category.aspx" style="background-color: #000080">Category</a></li>
+      <li><a href="Viewcart.aspx" style="background-color: #000080">Cart</a></li>
+      <li><a href="Contactus.aspx" style="background-color: #000080">Contact Us</a></li>
+     <%-- <li><a href="Aboutus.aspx" style="background-color: #000080">About Us</a></li>--%>
+      <li><a href="Feedback.aspx" style="background-color: #000080">Feedback</a></li>
+      <li><a href="editregistration.aspx" style="background-color: #000080">Edit Reg.</a></li>
+      <li><a href="ChangePassword.aspx" style="background-color: #000080">Change Pwd</a></li>
+      <li><asp:LinkButton ID="LinkButton1" runat="server" onclick="LinkButton1_Click" style="background-color: #000080">LinkButton</asp:LinkButton></li>
+    </ul>
+  </div>
+  <div id="sidebar" >
+  </div>
+  <div id="main"> <a name="TemplateInfo"></a>
+    
+    <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">        
+        </asp:ContentPlaceHolder>
+    </div>
+  
+  </div>
+</div>
+<div id="footer">
+  <div id="footer-content">
+    <div id="footer-right"> <a href="#">NIDHI</a> | <a href="#">PAYAL</a> | <a href="#">DHRUVI</a>
+    <div id="footer-left"> </div>
+  </div>
+</div>
+   
+   
+   
+ 
+</form>
+</body>
+</html>
